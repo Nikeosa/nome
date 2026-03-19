@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: white;
+    color: aqua;
+    line-height: 1.6;
+}
+
+section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(red, green, blue, alpha);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid salmon;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    z-index: 1000;
+}
+
+header.h1 {
+    font-size: 1.2rem;
+    color: grey;
+}
+
+nav a {
+    color: paleturquoise;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: antiquewhite;
+}
+
+#home h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+#home p {
+    color: aliceblue;
+}
+
+#projetos h2 {
+    margin-bottom: 20px;
+}
+
+.card {
+    background: navajowhite;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border: 1px solid ghostwhite;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+    color: blanchedalmond;
+}
+
+.card p {
+    color: beige;
+}
+
+#contato p {
+    color: aquamarine;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: floralwhite;
+    font-size: 0.9rem;
+    color: cornsilk;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    section {
+        padding: 100px 200px;
+    }
+}
